@@ -25,6 +25,13 @@ Soon you'll find projects for:
  🌻Continue growing my technology skills
  🌻Build a career in Tech
 
+ ## 💮 A Little About Me
+ I believe in learning continuously, challenging myself, and becoming better one skill one project at a time.
+
+ > *Learning today. Building tomorrow. Becoming HER*
+✨✨✨
+Thanks for visiting!
+
 <!--
 **SimplyShakera/SimplyShakera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
